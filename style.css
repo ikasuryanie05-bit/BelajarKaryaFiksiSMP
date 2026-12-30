@@ -1,0 +1,16 @@
+*{box-sizing:border-box}
+body{margin:0;height:100vh;overflow:hidden;background:#fbf0d2;font-family:Nunito,"Trebuchet MS",sans-serif;color:#0d2c54}
+#panggung{position:absolute;left:50%;top:50%;width:1344px;height:756px;background:url(aset/bg.jpg) center/cover}
+button{font:inherit;color:inherit;cursor:pointer}button:focus-visible{outline:4px solid #e8791a}
+.p{position:absolute;transform:translateX(-50%)}.p img{width:100%;display:block}
+.img{background:none;border:0;padding:0}button.img:hover{filter:brightness(1.08) drop-shadow(0 4px 6px #0004)}
+#kembali,#suara{position:absolute;z-index:2;top:68px}#kembali{left:72px;width:176px}#suara{right:70px;width:60px}#kembali img,#suara img{width:100%}#suara[aria-pressed=false]{filter:grayscale(1)}
+#layar{position:absolute;inset:0;text-align:center}
+#layar.teks{inset:52px 150px 56px 265px;overflow:auto;padding:0 12px}
+h1{font-size:44px;color:#14467a;text-shadow:0 3px #e7b75a;margin:6px 0 12px}
+.kotak,.pilih{background:#fff6df;border:3px solid #d5a24c;border-radius:16px}
+.kotak{padding:16px 24px;margin:12px auto;max-width:820px;text-align:left;line-height:1.6;font-size:18px}
+.pilih{display:block;width:100%;text-align:left;padding:10px 14px;margin:8px 0}.benar{background:#c9efc4}.salah{background:#ffd0c4}
+.biru{background:#14629c;color:#fff;border:3px solid #e7b75a;border-radius:30px;padding:10px 24px;margin:8px;font-weight:bold;font-size:19px}
+.nav{position:absolute;bottom:52px;right:120px}.nav.kiri{right:auto;left:240px}
+textarea{width:100%;min-height:80px;font:inherit;padding:8px}

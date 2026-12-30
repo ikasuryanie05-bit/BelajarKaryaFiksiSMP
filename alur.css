@@ -1,0 +1,6 @@
+.nb{position:absolute;z-index:4;margin:0!important;font-size:17px!important;padding:8px 18px!important}
+.nb:disabled{filter:grayscale(1);opacity:.75;cursor:not-allowed}
+.kunci img{filter:grayscale(1) brightness(.8)}button.kunci{cursor:not-allowed}button.img.kunci:hover{filter:none}
+.tanda{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font-size:58px;text-shadow:0 2px 8px #0008}
+.tanda.ok{left:auto;right:-6px;top:4px;transform:none;font-size:34px}
+.biru:disabled{filter:grayscale(1);opacity:.7;cursor:not-allowed}
